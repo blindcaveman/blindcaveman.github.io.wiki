@@ -1,1 +1,1 @@
-Rigel Research Internation http://blindcaveman.wordpress.com 
+http://blindcaveman.wordpress.com 
