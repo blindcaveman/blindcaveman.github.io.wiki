@@ -1,4 +1,5 @@
 MindMaps Decision Making
+
 MindMap-SmartChoice-Decision Making
     1. Problem
         The first step to making a good decision is to work on the right decision problem.
